@@ -1,0 +1,7 @@
+{"generated": 1793723682.0, "cold_start": false, "shelves": [
+ {"id": "on-repeat", "title": "On Repeat", "owner_only": true, "items": [
+  {"video_id": "AAAAAAAAAAA", "title": "made-up song", "artists": ["someone"], "album": null, "album_id": null, "artist_id": "UCxxxx", "cover": "https://i.ytimg.com/vi/AAAAAAAAAAA/hqdefault.jpg", "owned": false, "liked": false},
+  {"title": 42, "kind": "song"},
+  {"title": "an album", "album_id": "MPREb_x", "cover": "https://lh3.googleusercontent.com/y"}
+ ]}
+]}

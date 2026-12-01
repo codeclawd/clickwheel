@@ -1,0 +1,154 @@
+{
+ "com.apple.mobilephone": [
+  "phone",
+  "Phone"
+ ],
+ "com.apple.mobilesafari": [
+  "compass",
+  "Safari"
+ ],
+ "com.apple.MobileSMS": [
+  "chat-circle",
+  "Messages"
+ ],
+ "com.apple.Music": [
+  "music-notes-simple",
+  "Apple Music"
+ ],
+ "com.apple.facetime": [
+  "video-camera",
+  "FaceTime"
+ ],
+ "com.apple.mobilecal": [
+  "calendar-blank",
+  "Calendar"
+ ],
+ "com.apple.mobileslideshow": [
+  "image-square",
+  "Photos"
+ ],
+ "com.apple.camera": [
+  "camera",
+  "Camera"
+ ],
+ "com.apple.mobilemail": [
+  "envelope-simple",
+  "Mail"
+ ],
+ "com.apple.mobiletimer": [
+  "clock",
+  "Clock"
+ ],
+ "com.apple.Maps": [
+  "map-trifold",
+  "Maps"
+ ],
+ "com.apple.weather": [
+  "cloud-sun",
+  "Weather"
+ ],
+ "com.apple.reminders": [
+  "list-checks",
+  "Reminders"
+ ],
+ "com.apple.mobilenotes": [
+  "note-blank",
+  "Notes"
+ ],
+ "com.apple.stocks": [
+  "chart-line-up",
+  "Stocks"
+ ],
+ "com.apple.news": [
+  "newspaper",
+  "News"
+ ],
+ "com.apple.iBooks": [
+  "book-open",
+  "Books"
+ ],
+ "com.apple.AppStore": [
+  "squares-four",
+  "App Store"
+ ],
+ "com.apple.podcasts": [
+  "broadcast",
+  "Podcasts"
+ ],
+ "com.apple.tv": [
+  "television-simple",
+  "TV"
+ ],
+ "com.apple.Health": [
+  "heartbeat",
+  "Health"
+ ],
+ "com.apple.Home": [
+  "house-simple",
+  "Home"
+ ],
+ "com.apple.Passbook": [
+  "wallet",
+  "Wallet"
+ ],
+ "com.apple.Preferences": [
+  "gear-six",
+  "Settings"
+ ],
+ "com.apple.DocumentsApp": [
+  "folder-simple",
+  "Files"
+ ],
+ "com.apple.findmy": [
+  "crosshair-simple",
+  "Find My"
+ ],
+ "com.apple.shortcuts": [
+  "stack-simple",
+  "Shortcuts"
+ ],
+ "com.apple.MobileStore": [
+  "star",
+  "iTunes Store"
+ ],
+ "com.apple.tips": [
+  "lightbulb",
+  "Tips"
+ ],
+ "com.apple.MobileAddressBook": [
+  "address-book",
+  "Contacts"
+ ],
+ "com.apple.Bridge": [
+  "watch",
+  "Watch"
+ ],
+ "com.apple.VoiceMemos": [
+  "waveform",
+  "Voice Memos"
+ ],
+ "com.apple.compass": [
+  "navigation-arrow",
+  "Compass"
+ ],
+ "com.apple.measure": [
+  "ruler",
+  "Measure"
+ ],
+ "com.apple.calculator": [
+  "calculator",
+  "Calculator"
+ ],
+ "org.coolstar.odyssey.M8HR66Y695": [
+  "lock-simple-open",
+  "Odyssey"
+ ],
+ "org.coolstar.SileoStore": [
+  "package",
+  "Sileo"
+ ],
+ "com.ak.clickwheel": [
+  "music-notes-simple",
+  "music"
+ ]
+}

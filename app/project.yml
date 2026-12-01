@@ -1,0 +1,67 @@
+name: Clickwheel
+options:
+  bundleIdPrefix: com.ak
+  deploymentTarget:
+    iOS: "13.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "13.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGNING_ALLOWED: "NO"
+    CODE_SIGNING_REQUIRED: "NO"
+    CODE_SIGN_IDENTITY: ""
+targets:
+  Clickwheel:
+    type: application
+    platform: iOS
+    sources:
+      - path: Clickwheel
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ak.clickwheel
+        PRODUCT_NAME: Clickwheel
+        MARKETING_VERSION: "0.1"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: "NO"
+        INFOPLIST_FILE: Clickwheel/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon   # the Cavelock icon (owner 2026-11-04)
+    info:
+      path: Clickwheel/Info.plist
+      properties:
+        CFBundleDisplayName: Clickwheel
+        CFBundleShortVersionString: "0.1"
+        CFBundleVersion: "1"
+        UILaunchStoryboardName: ""
+        UIRequiresFullScreen: true
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIStatusBarStyle: UIStatusBarStyleLightContent
+        UIViewControllerBasedStatusBarAppearance: false
+        UIBackgroundModes: [audio]
+        UIAppFonts: [Newsreader.ttf, Newsreader-Italic.ttf]
+        UIFileSharingEnabled: true
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+  ClickwheelTests:
+    type: bundle.unit-test
+    platform: iOS
+    # No host app: Xcode 27's SDK makes a UIKit app without the UIScene lifecycle crash on launch in the simulator
+    # (the SE runs iOS 13 and is unaffected), so the tests compile the app's code themselves and run as a plain bundle.
+    sources:
+      - path: ClickwheelTests
+      - path: Clickwheel
+        excludes: ["AppDelegate.swift", "Info.plist", "Assets.xcassets", "Resources"]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.ak.clickwheel.tests
+        GENERATE_INFOPLIST_FILE: "YES"
+schemes:
+  Clickwheel:
+    build:
+      targets:
+        Clickwheel: all
+        ClickwheelTests: [test]
+    test:
+      targets: [ClickwheelTests]

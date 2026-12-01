@@ -1,0 +1,109 @@
+{
+ "generated": 1793723682.061547,
+ "cold_start": false,
+ "shelves": [
+  {
+   "id": "genius-mix",
+   "title": "Genius Mix",
+   "subtitle": "Built from what you play",
+   "items": [
+    {
+     "title": "Janice STFU",
+     "artists": [
+      "Drake"
+     ],
+     "duration": 237,
+     "album": null,
+     "video_id": "SD4yRDY9mek",
+     "album_id": null,
+     "spotify_id": null,
+     "kind": "song",
+     "cover": "https://i.ytimg.com/vi/SD4yRDY9mek/hq720.jpg?sqp=-oaymwEKCNUGEN8DIABIWg&rs=AMzJL3mxer7irzTXSQUch5lIBWxU2yAm9A",
+     "artist_id": "UCU6cE7pdJPc6DU2jSrKEsdQ",
+     "playlist_id": null,
+     "owned": false,
+     "liked": false
+    },
+    {
+     "title": "National Treasures",
+     "artists": [
+      "Drake"
+     ],
+     "duration": 209,
+     "album": null,
+     "video_id": "JffHTWti1es",
+     "album_id": null,
+     "spotify_id": null,
+     "kind": "song",
+     "cover": "https://i.ytimg.com/vi/JffHTWti1es/hq720.jpg?sqp=-oaymwEKCNUGEN8DIABIWg&rs=AMzJL3ltUJdZQIVsT4XbeRWsQgr8hfxeFQ",
+     "artist_id": "UCU6cE7pdJPc6DU2jSrKEsdQ",
+     "playlist_id": null,
+     "owned": false,
+     "liked": false
+    }
+   ]
+  },
+  {
+   "id": "because-MoR47PedfaU",
+   "title": "Because you played Shabang",
+   "subtitle": "Drake",
+   "items": [
+    {
+     "title": "Janice STFU",
+     "artists": [
+      "Drake"
+     ],
+     "duration": 237,
+     "album": null,
+     "video_id": "SD4yRDY9mek",
+     "album_id": null,
+     "spotify_id": null,
+     "kind": "song",
+     "cover": "https://i.ytimg.com/vi/SD4yRDY9mek/hq720.jpg?sqp=-oaymwEKCNUGEN8DIABIWg&rs=AMzJL3mxer7irzTXSQUch5lIBWxU2yAm9A",
+     "artist_id": "UCU6cE7pdJPc6DU2jSrKEsdQ",
+     "playlist_id": null,
+     "owned": false,
+     "liked": false
+    },
+    {
+     "title": "HOTEL LOBBY (Unc & Phew) (- A COLORS SHOW)",
+     "artists": [
+      "Takeoff",
+      "Quavo"
+     ],
+     "duration": 167,
+     "album": null,
+     "video_id": "x9yop0nYR9g",
+     "album_id": null,
+     "spotify_id": null,
+     "kind": "song",
+     "cover": "https://i.ytimg.com/vi/x9yop0nYR9g/hq720.jpg?sqp=-oaymwEKCNUGEN8DIABIWg&rs=AMzJL3kRQu0iqDeDuHrqXOI5nWAhQJGypQ",
+     "artist_id": "UCIpP8df8didoERprBbdZoWA",
+     "playlist_id": null,
+     "owned": false,
+     "liked": false
+    }
+   ]
+  },
+  {
+   "id": "artists-like-UCU6cE7pdJPc6DU2jSrKEsdQ",
+   "title": "Artists like Drake",
+   "items": [
+    {
+     "title": "6LACK",
+     "kind": "artist",
+     "artist_id": "UCgerUw6uCKCZIYvD5sz5ZNg",
+     "cover": "https://lh3.googleusercontent.com/qoiADqsIAucew6iIXbAEzifN4a2wVbOOtu1Rj9WsuhtHsbcztDZMzNwQ4HYoXmfaEP30yfIQm7uCEQ=w544-h544-l90-rj",
+     "artists": []
+    },
+    {
+     "title": "Swae Lee",
+     "kind": "artist",
+     "artist_id": "UCOrhSH-BVuBUAKk_rWRJFqQ",
+     "cover": "https://lh3.googleusercontent.com/yM2J48jdMXvjOFDWknBzl8CCQH9WbrRumsR_WYY2lTefqz9PWmJhF4Mu8iTulBHDxxFn-TuCReaL_A=w544-h544-l90-rj",
+     "artists": []
+    }
+   ]
+  }
+ ]
+}

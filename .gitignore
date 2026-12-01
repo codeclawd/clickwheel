@@ -1,0 +1,11 @@
+design/mock-assets/
+.env*
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.ddi/
+theme/_work/
+build/
+app/build/
+app/*.xcodeproj/xcuserdata/

@@ -1,0 +1,48 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- Renders docs/hero.png: docs/hero/render.sh. Real iPhone SE screenshots over the Blue hour wallpaper. -->
+<link rel="stylesheet" href="../../design/fonts/google.css">
+<style>
+  :root { --ink: #e9eef5; --soft: rgba(233,238,245,.62); --line: rgba(233,238,245,.14); }
+  * { margin: 0; box-sizing: border-box; }
+  html, body { width: 1600px; height: 900px; overflow: hidden; background: #0b1422; }
+  body {
+    position: relative; font-family: 'Newsreader', serif; color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+  .wall {
+    position: absolute; inset: -40px;
+    background: url(../../design/wallpapers/g-rain-1392.png) center / cover;
+    filter: saturate(1.05) brightness(.9);
+  }
+  .shade { position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(8,14,26,.78) 0%, rgba(8,14,26,.35) 46%, rgba(8,14,26,.1) 100%); }
+  .copy { position: absolute; left: 112px; top: 0; bottom: 0; width: 600px;
+    display: flex; flex-direction: column; justify-content: center; }
+  h1 { font-weight: 300; font-style: italic; font-size: 132px; letter-spacing: -0.02em; line-height: .95; }
+  .lede { margin-top: 30px; font-weight: 300; font-size: 33px; line-height: 1.32; color: var(--ink); max-width: 520px; }
+  .lede em { font-style: italic; }
+  .meta { margin-top: 42px; padding-top: 22px; border-top: 1px solid var(--line);
+    font-family: 'IBM Plex Mono', monospace; font-size: 15px; letter-spacing: .04em; color: var(--soft);
+    display: flex; gap: 22px; flex-wrap: wrap; width: fit-content; }
+  .phones { position: absolute; right: 92px; top: 50%; transform: translateY(-50%); width: 820px; height: 720px; }
+  .phone { position: absolute; width: 330px; border-radius: 26px; overflow: hidden;
+    box-shadow: 0 40px 90px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.09); }
+  .phone img { display: block; width: 100%; }
+  .p1 { left: 0;    top: 70px;  transform: rotate(-3deg); }
+  .p2 { left: 245px; top: 0;    z-index: 2; width: 350px; }
+  .p3 { left: 490px; top: 70px; transform: rotate(3deg); }
+</style></head>
+<body>
+  <div class="wall"></div><div class="shade"></div>
+  <div class="copy">
+    <h1>clickwheel</h1>
+    <p class="lede">A 2016 iPhone SE, turned back into an <em>iPod</em>. Six words on the home screen, and a music app for my own server.</p>
+    <div class="meta"><span>iOS 13.3.1</span><span>jailbroken</span><span>tapedeck client</span><span>tailscale</span></div>
+  </div>
+  <div class="phones">
+    <div class="phone p1"><img src="../screens/01-home.png"></div>
+    <div class="phone p2"><img src="../screens/02-now-playing.png"></div>
+    <div class="phone p3"><img src="../screens/03-lyrics.png"></div>
+  </div>
+</body></html>
