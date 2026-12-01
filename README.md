@@ -96,4 +96,12 @@ For use away from home, install the `tailscaled` package on the phone, start it 
 
 ## Credits
 
-Wallpapers come from Wikimedia Commons photos under CC licences. `design/wallpapers/SOURCES.md` lists each author. The Blue hour field starts from *Night cold* by Fan D (CC BY 2.0). Fonts: Newsreader and IBM Plex Mono (SIL Open Font License), General Sans (Fontshare). Icons in the mockups: Phosphor (MIT). Built on SnowBoard, Atria and Odyssey.
+Wallpapers come from Wikimedia Commons photos under CC licences. `design/wallpapers/SOURCES.md` lists each author. The Blue hour field starts from *Night cold* by Fan D (CC BY 2.0). Fonts: Newsreader and IBM Plex Mono (SIL Open Font License), General Sans (Indian Type Foundry, Fontshare license). The font files stay under their own licenses, not GPL; see `design/fonts/README.md`. Icons in the mockups: Phosphor (MIT). Built on SnowBoard, Atria and Odyssey.
+
+## License
+
+GPL-3.0, the same as [tapedeck](https://github.com/codeclawd/tapedeck). Wallpaper photos keep their own CC licences (see `design/wallpapers/SOURCES.md`).
+
+## For agents
+
+[AGENTS.md](AGENTS.md) has the commands, the iOS 13 rules and the phone rules. Claude Code reads it through [CLAUDE.md](CLAUDE.md). Run `scripts/test.sh` for the unit tests; it needs no phone.
